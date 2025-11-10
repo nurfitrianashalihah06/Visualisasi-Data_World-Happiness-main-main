@@ -1,6 +1,6 @@
 // ==================== KONFIGURASI ====================
 const config = {
-  dataPath: "../data/world_happiness.csv",
+  dataPath: "visualisasiData_world/data/world_happiness.csv",
   defaultYear: 2019,
   mapId: "map",
   scatterId: "#scatter",
